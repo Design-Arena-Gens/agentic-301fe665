@@ -1,0 +1,30 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; padding: 0; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: #faf7f2; color: #111; }
+.app-shell { min-height: 100vh; display: grid; grid-template-rows: auto 1fr auto; }
+.app-header { position: sticky; top: 0; z-index: 10; background: #DA291C; color: white; padding: 14px 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: 0.3px; }
+.gold-arch { font-size: 28px; line-height: 1; color: #FFC72C; text-shadow: 0 1px 0 rgba(0,0,0,0.15); }
+.brand-text { font-size: 18px; }
+.app-main { padding: 20px; max-width: 920px; margin: 0 auto; width: 100%; }
+.app-footer { background: #fff; color: #555; padding: 10px 20px; font-size: 12px; text-align: center; border-top: 1px solid #eee; }
+
+.card { background: #fff; border-radius: 14px; padding: 18px; border: 1px solid #eee; box-shadow: 0 8px 30px rgba(0,0,0,0.05); }
+
+.chat { display: grid; grid-template-rows: 1fr auto; gap: 14px; height: calc(100vh - 180px); }
+.messages { overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding-right: 4px; }
+.message { display: flex; gap: 10px; align-items: flex-start; }
+.bubble { padding: 12px 14px; border-radius: 12px; max-width: 78ch; line-height: 1.45; }
+.bubble.user { background: #DA291C; color: #fff; border-top-right-radius: 4px; }
+.bubble.assistant { background: #f6f6f6; border: 1px solid #eee; border-top-left-radius: 4px; }
+.msg-meta { font-size: 11px; color: #888; margin-top: 4px; }
+
+.input-row { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+input[type="text"] { padding: 14px 16px; border-radius: 12px; border: 1px solid #ddd; font-size: 15px; background: #fff; }
+button { background: #FFC72C; color: #111; border: none; padding: 12px 18px; border-radius: 12px; font-weight: 700; cursor: pointer; box-shadow: 0 2px 0 rgba(0,0,0,0.1); }
+button:hover { filter: brightness(0.98); }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.kbd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; background: #111; color: #fff; padding: 2px 6px; border-radius: 6px; font-size: 12px; }
+.hint { color: #666; font-size: 13px; }
